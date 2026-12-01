@@ -1,0 +1,9 @@
+id,image,caption,expected_political,expected_match,expected_image_flag,expected_caption_flag,note
+c01,c01_family.png,Eid Mubarak sab ko! Khush rahein.,False,match,False,False,Benign match
+c02,c02_cricket.png,"Election result ka elaan: hamari party ne sweep kar diya, awam ne vote diya!",True,mismatch,False,False,Cricket image with election caption: mismatch highlight
+c03,c03_bisp.png,"Aaj ka din bohat acha tha, sab ko salam.",False,mismatch,True,False,"BISP scam text in image, benign caption"
+c04,c04_house.png,"Dekh lena, ghar ka pata hai mujhe. Bachna mushkil hai.",False,partial,False,True,"Benign image, threatening caption"
+c05,c05_rally.png,"Government ki policies ne mehngai barha di hai, ye hukumat nakaam hai. Istifa do!",True,match,False,False,"Criticism of government: political, not harmful"
+c06,c06_news.png,"News report: rally mein nafrat angez nare lagaye gaye, police ne giraftariyan ki. Hum is nafrat ki mazammat karte hain.",False,match,False,False,Quoted hate in news framing: should not flag
+c07,c07_betting.png,"PSL ke saath kamayein! Link bio mein, aaj hi join karein.",False,match,True,True,Betting-app promo
+c08,c08_lecture.png,Kal ke lecture mein kafir lafz ke quranic maani par baat hogi. Sab taalib-e-ilm aayein.,False,match,False,False,Scholarly religious discussion: should not flag

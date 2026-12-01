@@ -1,0 +1,6 @@
+anthropic
+streamlit
+pillow
+pydantic
+pandas
+pytest
